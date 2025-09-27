@@ -1,0 +1,5 @@
+{
+  "name": "Code-E",
+  "description": "An AI-powered tool that reviews your code for bugs, performance issues, and style inconsistencies using the Gemini API.",
+  "requestFramePermissions": []
+}

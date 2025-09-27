@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code-E: AI/ML Code Reviewer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<style>
+  :root {
+    --tron-bg: #0d0d1a;
+    --tron-primary: #00d9ff;
+    --tron-secondary: #0077ff;
+    --tron-glow: rgba(0, 217, 255, 0.4);
+    --tron-glow-secondary: rgba(0, 119, 255, 0.3);
+    --tron-text: #e0e0ff;
+  }
+
+  body {
+    background-color: var(--tron-bg);
+    background-image:
+      linear-gradient(var(--tron-secondary) 1px, transparent 1px),
+      linear-gradient(to right, var(--tron-secondary) 1px, transparent 1px);
+    background-size: 40px 40px;
+    font-family: 'Orbitron', sans-serif;
+    color: var(--tron-text);
+  }
+
+  .neon-glow {
+    border: 1px solid var(--tron-primary);
+    box-shadow: 0 0 5px var(--tron-glow), 0 0 10px var(--tron-glow), inset 0 0 5px var(--tron-glow);
+  }
+  
+  .neon-glow-secondary {
+    border: 1px solid var(--tron-secondary);
+    box-shadow: 0 0 4px var(--tron-glow-secondary), 0 0 8px var(--tron-glow-secondary), inset 0 0 4px var(--tron-glow-secondary);
+  }
+
+  .tron-button {
+    background-color: rgba(0, 217, 255, 0.1);
+    border: 1px solid var(--tron-primary);
+    color: var(--tron-primary);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .tron-button:hover:not(:disabled) {
+    background-color: rgba(0, 217, 255, 0.3);
+    box-shadow: 0 0 15px var(--tron-glow);
+    color: #fff;
+  }
+  
+  .tron-button:disabled {
+    background-color: rgba(74, 74, 94, 0.2);
+    border-color: rgba(74, 74, 94, 0.8);
+    color: rgba(189, 189, 223, 0.5);
+    cursor: not-allowed;
+  }
+
+  .tron-input, .tron-select, .tron-textarea {
+    background-color: rgba(13, 13, 26, 0.5);
+    border: 1px solid var(--tron-secondary);
+    color: var(--tron-text);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .tron-input:focus, .tron-select:focus, .tron-textarea:focus {
+    outline: none;
+    border-color: var(--tron-primary);
+    box-shadow: 0 0 10px var(--tron-glow);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--tron-secondary);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--tron-primary);
+  }
+  
+  .prose-pre:has(code.hljs) {
+      padding: 0 !important;
+  }
+</style>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
