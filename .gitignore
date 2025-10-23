@@ -1,3 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+gse-venv/
+.venv
+
+# PyTorch & ML
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Training artifacts
+models/*
+!models/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+outputs/*
+!outputs/.gitkeep
+logs/*.log
+*.tensorboard
+
+# Data (don't commit training data)
+data/*.pdf
+data/**/*.pdf
+
+# Configuration (keep examples, ignore custom configs)
+config.json
+config_*.json
+!config_example.json
+
+# Environment variables
+.env
+.env.local
+
 # Logs
 logs
 *.log
@@ -7,6 +68,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Node modules (from original project)
 node_modules
 dist
 dist-ssr
@@ -22,3 +84,16 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp_requirements.txt
+*.tmp
+*.bak

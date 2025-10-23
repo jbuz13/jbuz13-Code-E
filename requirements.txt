@@ -1,0 +1,49 @@
+# Core Deep Learning Framework
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# Transformers and Model Libraries
+transformers>=4.36.0
+accelerate>=0.25.0
+peft>=0.7.0
+bitsandbytes>=0.41.3
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Data Processing
+datasets>=2.16.0
+pandas>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+pypdf>=3.17.0
+
+# Training Utilities
+tqdm>=4.66.0
+tensorboard>=2.15.0
+wandb>=0.16.0
+
+# Configuration and Logging
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Evaluation and Metrics
+scikit-learn>=1.3.0
+evaluate>=0.4.1
+rouge-score>=0.1.2
+
+# System Utilities
+psutil>=5.9.0
+GPUtil>=1.4.0
+
+# Optional: For advanced features
+einops>=0.7.0
+safetensors>=0.4.0
+
+# Development Tools (optional)
+ipython>=8.18.0
+jupyter>=1.0.0
